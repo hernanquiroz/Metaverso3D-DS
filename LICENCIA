@@ -1,0 +1,28 @@
+
+---
+
+### 📁 02 — `.gitignore`
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Modelos grandes (opcional, comenta si quieres subirlos)
+assets/*.glb
+assets/*.gltf
+!assets/.gitkeep
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+*.swp
