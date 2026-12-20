@@ -1,3 +1,4 @@
+
 # ============================================
 # Python
 # ============================================
@@ -7,7 +8,6 @@ __pycache__/
 *.so
 .Python
 build/
-develop-eggs/
 dist/
 downloads/
 eggs/
@@ -41,10 +41,6 @@ venv.bak/
 # ============================================
 # Modelos 3D (opcional)
 # ============================================
-# Los modelos se suben en runtime desde la UI,
-# así que no necesitas versionarlos en el repo.
-# Descomenta las líneas siguientes si decides
-# incluir modelos de ejemplo versionados.
 assets/*.glb
 assets/*.gltf
 assets/*.obj
@@ -86,13 +82,12 @@ logs/
 .cache/
 
 # ============================================
-# Jupyter / notebooks
+# Jupyter
 # ============================================
 .ipynb_checkpoints/
-*.ipynb_checkpoints
 
 # ============================================
-# Node (por si añades tooling JS)
+# Node
 # ============================================
 node_modules/
 npm-debug.log*
